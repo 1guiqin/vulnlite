@@ -1,0 +1,37 @@
+VulnLite 便携版使用说明
+========================
+
+1. 请先完整解压 VulnLite_Portable.zip。
+2. 解压后的 VulnLite 文件夹里必须同时包含：
+   - VulnLite.exe
+   - _internal 文件夹（里面包含 python311.dll、Qt 运行库等）
+3. 双击“启动 VulnLite.bat”或 VulnLite.exe 运行。
+
+关于目录探测
+------------
+目录爆破使用 dirsearch 0.5.0 的官方 Fuzzer API，运行包已经内置
+dirsearch 及其依赖，不需要另外安装 Python 或 dirsearch。
+
+关于 _internal 里的 .pyd / .dll
+--------------------------------
+这些是 Python 和 Qt 的程序运行库，不是文档，也没有必要双击打开。
+例如 PyQt5、NumPy、加密库都会以 .pyd 形式打包在 _internal 内。
+它们只能由 Python 解释器 / VulnLite.exe 自动加载，不能单独运行。
+请不要删除、移动或尝试用编辑器打开它们；启动程序只需要双击
+VulnLite.exe 或“启动 VulnLite.bat”。
+
+常见错误：Failed to load Python DLL ...
+------------------------------------------------
+原因：只移动了 VulnLite.exe，或者 _internal 文件夹没有完整复制/解压。
+VulnLite.exe 不能脱离 _internal 单独运行。
+
+正确做法：
+- 解压整个 ZIP；
+- 不要把 VulnLite.exe 单独拖到桌面；
+- 不要只复制 _internal 里的部分 DLL；
+- 如果需要移动程序，请移动整个 VulnLite 文件夹。
+
+系统要求：Windows 10 / 11 64 位。
+首次运行如遇 Windows SmartScreen，请确认文件来源后选择“更多信息 → 仍要运行”。
+
+数据目录：%APPDATA%\VulnLite

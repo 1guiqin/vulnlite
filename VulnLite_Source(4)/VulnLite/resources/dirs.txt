@@ -1,0 +1,110 @@
+# VulnLite 目录字典：path|category|interest
+# 仅包含只读 GET 探测路径，不包含会修改数据的接口。
+/.git/HEAD|敏感文件|high
+/.git/config|敏感文件|high
+/.env|敏感文件|high
+/.svn/entries|敏感文件|high
+/.DS_Store|敏感文件|medium
+/.htaccess|敏感文件|medium
+/.dockerignore|敏感文件|low
+/Dockerfile|敏感文件|medium
+/docker-compose.yml|敏感文件|high
+/web.config|敏感文件|high
+/config.php|敏感文件|high
+/config.json|敏感文件|high
+/appsettings.json|敏感文件|high
+/phpinfo.php|调试信息|high
+/info.php|调试信息|medium
+/test.php|调试信息|medium
+/phpmyadmin/|管理后台|high
+/phpmyadmin|管理后台|high
+/pma/|管理后台|medium
+/myadmin/|管理后台|medium
+/admin|管理后台|high
+/admin/|管理后台|high
+/admin.php|管理后台|high
+/admin/login|管理后台|high
+/administrator|管理后台|high
+/manager/html|管理后台|high
+/wp-admin/|管理后台|high
+/wp-login.php|登录入口|medium
+/login|登录入口|medium
+/login.php|登录入口|high
+/signin|登录入口|low
+/user/login|登录入口|medium
+/register|功能入口|low
+/backup|备份文件|high
+/backup/|备份文件|high
+/backup.zip|备份文件|high
+/www.zip|备份文件|high
+/web.zip|备份文件|high
+/database.sql|备份文件|high
+/db.sql|备份文件|high
+/dump.sql|备份文件|high
+/export/|备份文件|medium
+/bak/|备份文件|medium
+/db/|备份文件|medium
+/sql/|备份文件|medium
+/logs/|日志文件|medium
+/log/|日志文件|medium
+/error.log|日志文件|medium
+/access.log|日志文件|medium
+/server-status|调试信息|high
+/actuator|调试信息|high
+/actuator/env|调试信息|high
+/actuator/health|调试信息|medium
+/metrics|调试信息|medium
+/health|状态接口|low
+/status|状态接口|medium
+/version|状态接口|low
+/debug|调试信息|high
+/console|调试信息|high
+/trace|调试信息|medium
+/env|调试信息|high
+/install/|安装入口|medium
+/setup/|安装入口|medium
+/upgrade/|安装入口|low
+/swagger-ui.html|API 文档|medium
+/swagger.json|API 文档|medium
+/openapi.json|API 文档|medium
+/api/docs|API 文档|medium
+/api/swagger.json|API 文档|medium
+/redoc|API 文档|low
+/docs|API 文档|low
+/api|API 接口|low
+/api/v1|API 接口|low
+/api/v2|API 接口|low
+/v1|API 接口|low
+/v2|API 接口|low
+/graphql|API 接口|medium
+/xmlrpc.php|API 接口|medium
+/jmx-console/|管理后台|high
+/solr/|管理后台|high
+/nacos/|管理后台|high
+/eureka/|管理后台|medium
+/robots.txt|常见文件|low
+/sitemap.xml|常见文件|low
+/security.txt|常见文件|low
+/.well-known/security.txt|常见文件|low
+/crossdomain.xml|常见文件|medium
+/readme.txt|常见文件|low
+/CHANGELOG.md|常见文件|low
+/package.json|常见文件|medium
+/composer.json|常见文件|medium
+/uploads/|目录索引|low
+/files/|目录索引|low
+/download/|目录索引|low
+/static/|目录索引|info
+/assets/|目录索引|info
+/images/|目录索引|info
+/css/|目录索引|info
+/js/|目录索引|info
+/private/|目录索引|medium
+/tmp/|目录索引|medium
+/old/|目录索引|low
+/old|目录索引|low
+/new/|目录索引|info
+/download|目录索引|low
+/test/|目录索引|low
+/dev/|目录索引|medium
+/staging/|目录索引|medium
